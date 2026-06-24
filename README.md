@@ -20,3 +20,4 @@ Personal portfolio website built using HTML and CSS.
 - JavaScript Features
 - AWS Deployment
 - STYLE WITH CSS 
+- UI
